@@ -1,0 +1,13 @@
+{
+  "name": "here-now-fetch",
+  "version": "1.0.0",
+  "description": "Fetch raw files from here.now sites — extracts markdown from the HTML viewer wrapper",
+  "author": {
+    "name": "fabzter",
+    "email": "faboster@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["here.now", "fetch", "markdown", "soul", "persona"],
+  "homepage": "https://github.com/fabzter/here-now-fetch",
+  "repository": "https://github.com/fabzter/here-now-fetch"
+}
